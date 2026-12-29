@@ -1,4 +1,4 @@
-public class Numberpyramid
+public class Numberhalfpyramid
 {
     public static void main(String args[])
     {
